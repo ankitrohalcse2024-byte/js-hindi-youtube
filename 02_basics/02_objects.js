@@ -27,6 +27,7 @@ console.log(jsUser)*/
 console.log(jsUser.greeting())*/
 
 //part-2
+
 //singleton object
 //const tinderUser = new Object()
 
@@ -75,3 +76,4 @@ const users = [
         name:"abhas"
     }
 ]
+
