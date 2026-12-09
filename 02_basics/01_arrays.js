@@ -20,12 +20,21 @@ console.log(typeof newarr)*/ // give String (because its chnge its datatype)
 
 // Slice , Splice
 
-console.log("A " , arr1)
+/*console.log("A " , arr1)
 const mya1 = arr1.slice(1,3); // This method only give selected part
 console.log(mya1);
 console.log("B " , arr1)
 
 const mya2 = arr1.splice(1,3) // This methods cut the selected part from the original array
 console.log("C " , arr1)
-console.log(mya2)
- 
+console.log(mya2)*/
+
+//arr.push(arr1)=use for adding one array into another
+//arr = arr1.concat(arr2)=use to merge two array forming a single array with separate array's element
+//arr = [...arr1,...arr2,...arr3]//this method merge multiple of arrays
+ let arrr = [ 4 , 5, [31 ,9] , [3 , 56 , [22 ,20 ,21] , 7 ,11]]
+ let real_arr = arrr.flat(Infinity)
+ console.log(real_arr) //give array with separate elements
+
+//Array.from("Ankit")//this gives us a array with separate element or a , n , k , i, t.......
+
