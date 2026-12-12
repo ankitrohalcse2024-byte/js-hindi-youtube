@@ -32,7 +32,22 @@ case val:
 if(Object.keys(emptyObj).length === 0){
     console.log("object is empty");
 }*/
-
-
+               //In Console
+        /*false == 0 (true)
+        false == ''(true)
+        0 == '' (true)*/
+     //Nullish Coalescing operator (??): null undefined
+let val1;
+val1 = 2 ?? 5
+console.log(val1);
+let val2;
+val2 = null ?? 4
+console.log(val2)
+let val3;
+val3 = undefined ?? 9
+console.log(val3)
+              //Terniary operator
+const tea = 651
+tea >= 500 ? console.log("yes, u may") : console.log("no , u can't");
 
 
