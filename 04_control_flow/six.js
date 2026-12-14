@@ -12,15 +12,21 @@ const item = coding.forEach((value) => {
 console.log(item);*/
 //above this for each method , it don't return  
 //Another way of working like filter methods
-const newNums = []
+/*const newNums = []
 myNums.forEach((num) => {
     if(num > 4){
         newNums.push(num)
     }
 }) 
-console.log(newNums)
+console.log(newNums)*/
        //Map()
 const myNumbers = [ 1 ,2 , 3, 4, 5, 33, 22, 11, 12]
+const newNumbers = myNumbers.map((num) => num +10)
+console.log(newNumbers)
+       //chainig
+const vall = [ 2,3, 4, 5, 11, 33, 7, 5, 54, 22, 16]
+const values = vall.map((num) => num * 10).map((num) => num+1).filter((num) => num > 100)
+console.log(values)
 
 
  
